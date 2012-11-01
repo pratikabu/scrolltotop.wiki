@@ -1,8 +1,7 @@
 # Scroll To Top
 The official website for this project is: [http://pratikabu.users.sourceforge.net/extensions/scrolltotop](http://pratikabu.users.sourceforge.net/extensions/scrolltotop)
 
-## What does this extension does?
-***
+## What this extension does?
 * It provides a simple button at the bottom-right corner of the page.
 * You click on that and you will find yourself at the top of the page with nice animation.
 * It is available for your favorite browser.
