@@ -1,4 +1,3 @@
-# Scroll To Top
 The official website for this project is: [http://pratikabu.users.sourceforge.net/extensions/scrolltotop](http://pratikabu.users.sourceforge.net/extensions/scrolltotop)
 
 ## What this extension does?
