@@ -1,0 +1,1 @@
+Here information about release will be maintained. Starting from release 3.5
