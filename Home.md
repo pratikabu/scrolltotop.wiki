@@ -8,6 +8,8 @@ Download for [Google Chrome](http://chrome.google.com/webstore/detail/scroll-to-
 
 Download for [Apple Safari](http://pratikabu.users.sourceforge.net/extensions/scrolltotop/safaridownload.php)
 
+Download for [Opera](http://addons.opera.com/en/extensions/details/scroll-to-top)
+
 ## What this extension does?
 * It provides a simple button at the bottom-right corner of the page.
 * You click on that and you will find yourself at the top of the page with nice animation.
@@ -16,7 +18,7 @@ Download for [Apple Safari](http://pratikabu.users.sourceforge.net/extensions/sc
 * You can configure the location of the icon to any of the four locations on your screen.
 * You can toggle functionalities.
 
-Consider [donation](https://addons.mozilla.org/en-US/firefox/addon/scroll-to-top/developers) for continuity of this project.
+Consider [donation](http://pratikabu.users.sourceforge.net/extensions/scrolltotop/donate.php) for continuity of this project.
 
 Thanks,
 Pratik Soni
