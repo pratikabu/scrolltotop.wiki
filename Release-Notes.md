@@ -10,6 +10,8 @@ Changes in Version 3.6:
 - lots of other stability fixes
 - code refactoring
 
+See [blog post](http://pratikabu.blogspot.com/2012/11/scroll-to-top-version-36-released.html) for discussions.
+
 Changes in Version 3.5:
 ------------
 - multiple stability changes for iFrames
