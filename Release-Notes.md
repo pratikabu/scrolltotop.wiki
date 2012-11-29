@@ -1,4 +1,14 @@
-The latest release 3.5 is a major release. Update to this version to get the most out of Scroll To Top. :)
+The latest release 3.6 is a major release. Update to this version to get the most out of Scroll To Top. :)
+
+Changes in Version 3.6:
+------------
+- added icon gallery to choose other icons
+- now user can upload there own icon to scroll
+- removed support for internal frames and iframes
+- fix for a severe bug, which comes into play when user is typing in any html editor
+- new options page for Safari browser
+- lots of other stability fixes
+- code refactoring
 
 Changes in Version 3.5:
 ------------
