@@ -1,4 +1,17 @@
-The latest release 3.6 is a major release. Update to this version to get the most out of Scroll To Top. :)
+The latest release 3.7 is a major release. Update to this version to get the most out of Scroll To Top. :)
+
+Changes in Version 3.7:
+------------
+- Dual Arrow Support
+- New and refreshing icons in the library
+- Middle position added for locations
+- Revamped interface of Options page
+- More options in the Options page
+- Multiple stability fixes
+- Bug fixes
+- Code refactoring
+
+See [blog post](http://pratikabu.blogspot.in/2013/01/scroll-to-top-version-37-released.html) for discussions.
 
 Changes in Version 3.6:
 ------------
