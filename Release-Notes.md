@@ -1,4 +1,14 @@
-The latest release 3.7 is a major release. Update to this version to get the most out of Scroll To Top. :)
+The latest release 4.0 is a major release. Update to this version to get the most out of Scroll To Top. :)
+
+Changes in Version 4.0:
+------------
+- Flip between Scroll Up and Scroll Down based on the current location.
+- New Icon Gallery for Dual Arrow.
+- Arrange Dual Icons in Horizontal or Vertical arrangement.
+- New icons for Single arrow.
+- Pause anywhere by clicking on the same icon when scrolling.
+- Open Settings page in a convenient way.
+- Refactored the code to give faster performance.
 
 Changes in Version 3.7:
 ------------
