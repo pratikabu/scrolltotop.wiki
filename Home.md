@@ -1,4 +1,4 @@
-The official website for this project is: [http://pratikabu.users.sourceforge.net/extensions/scrolltotop](http://pratikabu.users.sourceforge.net/extensions/scrolltotop)
+The official website for this project is: [https://scrolltotop.pratikabu.com](https://scrolltotop.pratikabu.com)
 
 ### Get Scroll To Top for your browser:
 
