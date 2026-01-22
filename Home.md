@@ -1,4 +1,4 @@
-# FQA
+# FAQ
 ## What is Smart Direction Mode?
 Smart Direction Mode rotates the icon based on scrolling direction.
 
